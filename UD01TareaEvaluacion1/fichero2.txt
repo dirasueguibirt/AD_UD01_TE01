@@ -1,0 +1,1 @@
+Esto es un fichero que contiene varias palabras y hay que obtener la palabra con mas caracteres con BufferedReader y BufferedWriter.
