@@ -25,7 +25,6 @@ public class UD01_TE1_01 {
 		
 		//por cada caracter, escribimos en el fichero de destino 
 		for (int i = contenido.length -1; i >= 0; i--) { 
-			//System.out.print(contenido[i]); 
 			ficEscritura.write(contenido[i]); 
 		} 
 		
